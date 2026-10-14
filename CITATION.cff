@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use any of the figures, the code or the data, please cite this repository. If you follow research ethics, I will be happy to work with you and to share the code along with the notes."
+title: "Mechanical Distributions of the Charged Kaon in the Light-Front Quark Model"
+authors:
+  - family-names: Puhan
+    given-names: Satyajit
+    email: puhansatyajit@gmail.com
+    affiliation: "Institute of Physics, Academia Sinica, Taipei"
+year: 2026
+repository-code: "https://github.com/satyajitpuhan/Kaon-Mechanical-Distributions-LFQM"

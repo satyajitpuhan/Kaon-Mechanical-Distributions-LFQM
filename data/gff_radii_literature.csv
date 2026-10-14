@@ -1,0 +1,7 @@
+# K+ GFF radii [fm]: rA = slope of A, rD = slope of D (both r^2 = -6 F'/F(0)), rmech = 6D(0)/int D dt; blank = not given
+# label,category,rA,eA,rA_u,eA_u,rA_s,eA_s,rD,eD,rD_u,eD_u,rD_s,eD_s,rmech,emech,bibkey,source
+CSM (RL),model,0.40,,0.45,,0.37,,0.63,,0.85,,0.39,,,,Xu:2023izo,arXiv:2311.14832 Table 2 (r_theta2, r_theta1)
+CSM (AA),model,0.41,0.03,0.48,0.03,0.36,0.03,0.68,0.04,0.91,0.05,0.42,0.03,,,Xu:2023izo,arXiv:2311.14832 Table 2
+BLFQ,model,0.38,0.04,,,,,,,,,,,0.67,0.07,Sain:2026snj,arXiv:2605.18350 Eq.(34) dipole fit
+NJL,model,0.309,,,,,,,,,,,,,,Liu:2026oeu,arXiv:2608.29848 Table III LF 0.252 x sqrt(3/2)
+Holographic,model,0.35,,,,,,,,,,,,,,Liu:2025vfe,arXiv:2503.18747 Eq.(51)

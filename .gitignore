@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.log
+*.aux
+*.toc
+*.out
+paper/
+*.zip
+*:Zone.Identifier

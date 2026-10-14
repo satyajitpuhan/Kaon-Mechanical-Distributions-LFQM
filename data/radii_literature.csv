@@ -1,0 +1,15 @@
+# K+ charge radius and flavour radii [fm]; errors propagated from <r^2> where only that is quoted; blank = not given
+# label,category,r,err,r_u,err_u,r_s,err_s,bibkey,source
+LCQM,model,0.568,,0.663,,0.406,,Puhan:2025pfs,PRD 111 (2025) arXiv:2505.02507 Table I
+NJL,model,0.586,,0.646,,0.441,,Hutauruk:2016sug,PRC 94 035201 arXiv:1604.02853 Table II
+CSM (RL),model,0.58,,0.64,,0.44,,Xu:2023izo,EPJC 84 (2024) arXiv:2311.14832 Table 2
+CSM (AA),model,0.51,0.03,0.55,0.04,0.43,0.03,Xu:2023izo,EPJC 84 (2024) arXiv:2311.14832 Table 2
+BLFQ,model,0.54,0.03,,,,,Jia:2018ary,PRC 99 035206 arXiv:1811.08512 Table IV
+ChPT,chpt,0.602,0.060,,,,,Bijnens:2002hp,JHEP 03 (2002) 046 arXiv:hep-ph/0203049 Eq.(4.27) <r2>=0.363(72)
+Dispersive,chpt,0.599,0.003,,,,,Stamen:2022uqh,EPJC 82 (2022) 432 arXiv:2202.11106 <r2>=0.359(3)
+ETMC,lattice,0.538,0.012,,,,,Alexandrou:2021ztx,PRD 105 054502 arXiv:2111.08135 Eq.(44) <r2>=0.289(3)(13)
+JLQCD,lattice,0.616,0.028,,,,,Aoki:2015pba,PRD 93 034504 arXiv:1510.06470 Eq.(106) <r2>=0.380(12)(+7-1)(31)
+BNL,lattice,0.600,0.002,,,,,Ding:2024lfj,PRL 133 181902 arXiv:2404.04412 <r2>=0.360(2)
+Dally,expt,0.530,0.050,,,,,Dally:1980dj,PDG listing
+NA7,expt,0.580,0.040,,,,,Amendolia:1986ui,PDG listing
+PDG,expt,0.560,0.031,,,,,ParticleDataGroup:2024cfk,PDG average
